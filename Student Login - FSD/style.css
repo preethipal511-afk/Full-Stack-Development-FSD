@@ -1,0 +1,56 @@
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #d9c5ff, #f3e7ff);
+    text-align: center;
+}
+
+.login-box {
+    background-color: white;
+    width: 300px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(80, 40, 120, 0.2);
+}
+
+h2 {
+    color: #6a35a5;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #d5c3ed;
+    border-radius: 8px;
+    outline: none;
+    font-family: Georgia, serif;
+}
+
+input:focus {
+    border-color: #8845c5;
+}
+
+button {
+    background: linear-gradient(135deg, #8845c5, #54228c);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #54228c;
+}
+
+#message {
+    font-weight: bold;
+    color: #6a35a5;
+}
